@@ -12,4 +12,4 @@ Sensors
 * FLC: 10
 * BLC: 20
 * BRC: 30
-FRC:40
+* FRC:40
